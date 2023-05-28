@@ -11,4 +11,4 @@ https://app.genmymodel.com/api/projects/_bwI2gPp_Ee2JlLbgf0QSMg/diagrams/_bwI2g_
 ## Episodios:
 -La clase episodios tiene como atributos nombre,resumen y duración y esta relacionada con **Episodios-Director** por composición ya que un episodio no se puede crear sin un director ademas de ser de 1 a muchos otra relación es **Episodios-Serie** la cual esta asociada por composición ya que no pueden existir una sin la otra y su relación es de 1.
 ## Plataforma:
--La clase plataforma tiene como atributos nombre,sitioweb,planes y precio y su única relación es por agregación ya que cada una son independientes de la otra y pueden existir sin, su relación es de muchos.
+-La clase plataforma tiene como atributos nombre,sitioweb,planes y precio y su única relación es **Plataforma-Series** por agregación ya que cada una son independientes de la otra y pueden existir sin, su relación es de muchos.
